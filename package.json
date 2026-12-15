@@ -2,6 +2,8 @@
   "name": "mindbuild",
   "version": "0.0.0",
   "private": true,
+  "description": "MindBuild is an AI coding agent that keeps working with you to build what you want.",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "ready": "vp check && vp run -r test && vp run -r build",

@@ -1,0 +1,3 @@
+- insert:
+    - id: mindbuild
+      name: "@mindbuild/core"

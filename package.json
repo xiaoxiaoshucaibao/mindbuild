@@ -6,11 +6,14 @@
   "license": "MIT",
   "type": "module",
   "scripts": {
-    "ready": "vp check && vp run -r test && vp run -r build",
-    "prepare": "vp config"
+    "prepare": "vp config && mind config",
+    "agent": "mind dsh --profile web",
+    "ready": "vp check && vp test && vp run -r build"
   },
   "devDependencies": {
-    "@cloudflare/oxlint-config": "^0.2.0",
+    "@cloudflare/oxlint-config": "0.3.0",
+    "@mindbuild/core": "workspace:*",
+    "verkit": "catalog:",
     "vite-plus": "catalog:"
   },
   "devEngines": {
@@ -21,6 +24,6 @@
     }
   },
   "engines": {
-    "node": ">=22.18.0"
+    "node": "24.22.3"
   }
 }

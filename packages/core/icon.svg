@@ -1,0 +1,66 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="512"
+  height="512"
+  viewBox="0 0 512 512"
+  fill="none"
+>
+  <defs>
+    <radialGradient
+      id="mGradient"
+      cx="296.8"
+      cy="256.9"
+      r="248"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop offset="0" stop-color="#7EC1FE" />
+      <stop offset="0.55" stop-color="#5673EA" />
+      <stop offset="1" stop-color="#5673EA" />
+    </radialGradient>
+    <linearGradient
+      id="ray0"
+      x1="214"
+      y1="152.5"
+      x2="256.4"
+      y2="130"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop offset="0" stop-color="#D4BDE3" />
+      <stop offset="1" stop-color="#CFAFE3" />
+    </linearGradient>
+    <linearGradient
+      id="ray1"
+      x1="329"
+      y1="135.8"
+      x2="372.2"
+      y2="156.9"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop offset="0" stop-color="#C69AE4" />
+      <stop offset="1" stop-color="#C18BE4" />
+    </linearGradient>
+    <linearGradient
+      id="ray2"
+      x1="405.2"
+      y1="209.3"
+      x2="415.1"
+      y2="256.3"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop offset="0" stop-color="#B978E5" />
+      <stop offset="1" stop-color="#B368E5" />
+    </linearGradient>
+  </defs>
+  <path
+    d="M97.1 387.6L120.5 211.6L220.5 283.6L296.8 256.9L349.1 387.6"
+    stroke="url(#mGradient)"
+    stroke-width="62"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <g stroke-width="48" stroke-linecap="round">
+    <path d="M247.9 165.1L222.5 117.4" stroke="url(#ray0)" />
+    <path d="M342.3 163.4L358.9 129.3" stroke="url(#ray1)" />
+    <path d="M398.4 235.3L421.9 230.3" stroke="url(#ray2)" />
+  </g>
+</svg>

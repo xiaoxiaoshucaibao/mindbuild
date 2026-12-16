@@ -1,0 +1,66 @@
+{
+  "name": "@mindbuild/core",
+  "version": "0.0.0",
+  "description": "MindBuild is an AI coding agent that keeps working with you to build what you want.",
+  "license": "MIT",
+  "bin": {
+    "mind": "./src/bin.ts"
+  },
+  "files": [
+    "dist",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon.svg": "./icon.svg"
+  },
+  "publishConfig": {
+    "bin": {
+      "mind": "./dist/bin.mjs"
+    },
+    "exports": {
+      ".": "./dist/index.mjs",
+      "./package.json": "./package.json",
+      "./locale/*.json": "./locale/*.json",
+      "./icon.svg": "./icon.svg"
+    },
+    "access": "public"
+  },
+  "scripts": {
+    "build": "vp pack",
+    "dev": "vp pack --watch",
+    "test": "vp test",
+    "check": "vp check",
+    "prepublishOnly": "vp run build"
+  },
+  "dependencies": {
+    "@commander-js/extra-typings": "catalog:",
+    "@deepseek-ai/dsh": "0.3.0-rc.2",
+    "consola": "catalog:",
+    "figlet": "catalog:",
+    "gradient-string": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "4.2.0",
+    "@deepseek-ai/dsh-cmdline": "0.3.0-rc.2",
+    "@types/node": "catalog:",
+    "typescript": "catalog:",
+    "vite-plus": "catalog:"
+  },
+  "icon": "./icon.svg",
+  "engines": {
+    "dsh": "0.3.0-rc.2",
+    "node": "^24.22.3 || >=26.13.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -2,6 +2,9 @@ import cloudflare from "@cloudflare/oxlint-config/vite-plus";
 import { defineConfig } from "vite-plus";
 
 export default defineConfig({
+  test: {
+    slowTestThreshold: 600,
+  },
   staged: {
     "*": "vp check --fix",
   },

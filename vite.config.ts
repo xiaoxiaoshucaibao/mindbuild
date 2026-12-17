@@ -2,6 +2,15 @@ import cloudflare from "@cloudflare/oxlint-config/vite-plus";
 import { defineConfig } from "vite-plus";
 
 export default defineConfig({
+  create: {
+    templates: [
+      {
+        name: "MindBuild Create Library",
+        description: "Create mindbuild libraries.",
+        template: "./tools/create-library",
+      },
+    ],
+  },
   test: {
     slowTestThreshold: 600,
   },

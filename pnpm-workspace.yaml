@@ -8,6 +8,7 @@ catalogMode: prefer
 catalog:
   "@commander-js/extra-typings": 15.1.0
   "@types/node": ^26.6.5
+  bingo: 0.18.0
   consola: 3.4.2
   figlet: 1.13.0
   gradient-string: 3.0.0

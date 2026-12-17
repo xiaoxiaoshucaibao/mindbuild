@@ -1,0 +1,20 @@
+{
+  "name": "@mindbuild/create-library",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Create mindbuild libraries.",
+  "bin": "./bin/index.ts",
+  "type": "module",
+  "scripts": {
+    "test": "vp test",
+    "dev": "node bin/index.ts"
+  },
+  "dependencies": {
+    "bingo": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "typescript": "catalog:"
+  }
+}

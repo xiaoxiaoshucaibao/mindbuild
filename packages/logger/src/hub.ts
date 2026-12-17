@@ -13,7 +13,7 @@ export interface LogEvent {
 export type LogInterceptor = (event: LogEvent) => void;
 
 export interface LoggerOptions {
-  readonly brand?: string;
+  readonly scope?: string;
   readonly level?: number;
 }
 
@@ -71,8 +71,11 @@ function bind(instance: ConsolaInstance, interceptors: Array<RegisteredIntercept
   };
 }
 
-export function createHub(consola: ConsolaInstance, brand?: string): Logger {
-  const root = brand ? consola.withTag(brand) : consola;
+const BRAND = "mindbuild";
+
+export function createHub(consola: ConsolaInstance, scope?: string): Logger {
+  const branded = consola.withTag(BRAND);
+  const root = scope === undefined ? branded : branded.withTag(scope);
   const interceptors: Array<RegisteredInterceptor> = [];
   root.addReporter({
     log(logObj: LogObject) {

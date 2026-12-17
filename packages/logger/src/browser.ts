@@ -13,9 +13,10 @@ export type {
 
 export { LogLevels } from "consola/browser";
 
-export function createLogger(options?: LoggerOptions): Logger {
+export function createLogger(scopeOrOptions?: string | LoggerOptions): Logger {
+  const options = typeof scopeOrOptions === "string" ? { scope: scopeOrOptions } : scopeOrOptions;
   return createHub(
     createConsola(options?.level === undefined ? {} : { level: options.level }),
-    options?.brand,
+    options?.scope,
   );
 }

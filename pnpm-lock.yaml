@@ -242,9 +242,9 @@ importers:
       '@deepseek-ai/dsh':
         specifier: 0.3.0-rc.2
         version: 0.3.0-rc.2(165bdb75dd67a79c80af1eb13b724854)
-      consola:
-        specifier: 'catalog:'
-        version: 3.4.2
+      '@mindbuild/logger':
+        specifier: workspace:*
+        version: link:../logger
       figlet:
         specifier: 'catalog:'
         version: 1.13.0
@@ -270,6 +270,22 @@ importers:
       vite-plus:
         specifier: 'catalog:'
         version: 1.10.0(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(typescript@7.0.2)(vitest@5.1.2)(yaml@2.9.1)
+
+  packages/logger:
+    dependencies:
+      consola:
+        specifier: 'catalog:'
+        version: 3.4.2
+    devDependencies:
+      '@types/node':
+        specifier: 'catalog:'
+        version: 26.6.12
+      typescript:
+        specifier: 'catalog:'
+        version: 7.0.2
+      vite-plus:
+        specifier: 'catalog:'
+        version: 1.10.0(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(typescript@7.0.2)(vitest@5.1.2)(yaml@2.9.1)
 
   tools/create-library:
     dependencies:

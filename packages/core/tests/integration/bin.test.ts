@@ -38,7 +38,7 @@ test("mind dsh reports a missing marker on stderr without a stack and exits 1", 
     const result = await runMind(cwd, ["dsh", "web"]);
 
     expect(result.exitCode).toBe(1);
-    expect(result.stderr).toContain(`[error] [mindbuild:mind:dsh] ${NOT_CONFIGURED}`);
+    expect(result.stderr).toContain(`[error] [mindbuild:core:mind:dsh] ${NOT_CONFIGURED}`);
     expect(result.stderr).not.toContain("at runDSH");
     expect(result.stdout).not.toContain(NOT_CONFIGURED);
   } finally {

@@ -3,7 +3,7 @@ import { runDSH } from "./cli/commands/dsh.ts";
 import { NotConfiguredError } from "./cli/configured-marker.ts";
 import { CORE_COMMAND_NAME, DSH_COMMAND_NAME } from "./cli/constants.ts";
 import { createProgram } from "./cli/program.ts";
-import { logger } from "./cli/logger.ts";
+import { logger } from "./logger/node.ts";
 
 const passthrough = {
   [DSH_COMMAND_NAME]: runDSH,

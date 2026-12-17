@@ -1,6 +1,6 @@
 import { expect, test } from "vite-plus/test";
-import { createLogger } from "../../../src/logger/browser.ts";
-import type { LogEvent } from "../../../src/logger/browser.ts";
+import { createLogger } from "../src/browser.ts";
+import type { LogEvent } from "../src/browser.ts";
 
 test("the browser logger delivers intercepted logs", () => {
   const events: Array<LogEvent> = [];
@@ -8,7 +8,7 @@ test("the browser logger delivers intercepted logs", () => {
   console.error = () => {};
 
   try {
-    const log = createLogger({ brand: "acme" });
+    const log = createLogger("acme");
     log.intercept("error", (event) => {
       events.push(event);
     });
@@ -17,5 +17,5 @@ test("the browser logger delivers intercepted logs", () => {
     console.error = error;
   }
 
-  expect(events).toEqual([{ level: "error", tag: "acme:dsh", args: ["marker missing"] }]);
+  expect(events).toEqual([{ level: "error", tag: "mindbuild:acme:dsh", args: ["marker missing"] }]);
 });

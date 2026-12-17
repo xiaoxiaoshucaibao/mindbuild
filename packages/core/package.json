@@ -41,7 +41,7 @@
   "dependencies": {
     "@commander-js/extra-typings": "catalog:",
     "@deepseek-ai/dsh": "0.3.0-rc.2",
-    "consola": "catalog:",
+    "@mindbuild/logger": "workspace:*",
     "figlet": "catalog:",
     "gradient-string": "catalog:",
     "zod": "catalog:"

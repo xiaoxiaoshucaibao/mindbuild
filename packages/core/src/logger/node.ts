@@ -1,21 +1,12 @@
-import { createConsola } from "consola";
-import { createHub } from "./hub.ts";
-import type { Logger, LoggerOptions } from "./hub.ts";
+import { createLogger } from "@mindbuild/logger/node";
+import type { LogInterceptor, LogSelector } from "@mindbuild/logger/node";
 
-export type {
-  LogEvent,
-  LogInterceptor,
-  LogLevel,
-  LogSelector,
-  Logger,
-  LoggerOptions,
-} from "./hub.ts";
+const hub = createLogger("core");
 
-export { LogLevels } from "consola";
+export function logger(tag: string) {
+  return hub.withTag(tag);
+}
 
-export function createLogger(options?: LoggerOptions): Logger {
-  return createHub(
-    createConsola(options?.level === undefined ? {} : { level: options.level }),
-    options?.brand,
-  );
+export function intercept(level: LogSelector, interceptor: LogInterceptor) {
+  return hub.intercept(level, interceptor);
 }

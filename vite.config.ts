@@ -31,6 +31,12 @@ export default defineConfig({
     },
   },
   run: {
-    cache: true,
+    tasks: {
+      agent: {
+        command: "mind dsh --profile web",
+        cache: false,
+      },
+      ready: ["vp check", "vp test", "vp run -r build"],
+    },
   },
 });

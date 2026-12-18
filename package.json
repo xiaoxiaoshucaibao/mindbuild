@@ -6,9 +6,7 @@
   "license": "MIT",
   "type": "module",
   "scripts": {
-    "prepare": "vp config && mind config",
-    "agent": "mind dsh --profile web",
-    "ready": "vp check && vp test && vp run -r build"
+    "prepare": "vp config && mind config"
   },
   "devDependencies": {
     "@cloudflare/oxlint-config": "0.3.0",

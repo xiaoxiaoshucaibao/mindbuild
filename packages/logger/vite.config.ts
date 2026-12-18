@@ -13,4 +13,15 @@ export default defineConfig({
       devExports: true,
     },
   },
+  run: {
+    tasks: {
+      build: "vp pack",
+      dev: {
+        command: "vp pack --watch",
+        cache: false,
+      },
+      test: "vp test",
+      check: "vp check",
+    },
+  },
 });

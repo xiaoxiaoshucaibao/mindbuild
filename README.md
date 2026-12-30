@@ -14,7 +14,9 @@ MindBuild 是一个「应物随心、与子偕行」的 AI 协作者。
 - [x] 约束 commit message 规范
 - [ ] 移除 Vite+ Monorepo 的示例包
 - [ ] 明确 catalog 的收录范围与版本升级方式
-- [ ] 统一全仓使用 LF，并避免 Git 客户端改写换行
+- [ ] 统一全仓使用 LF，并避免 Git 客户端改写换行（已加上 `.gitattributes` 兜底，契约检查延后）
+- [x] 用 EditorConfig 约定文件格式，并用命令行校验仓库是否符合约定
+- [ ] 锁定仓库使用的 Node.js 版本，避免各环境运行时不一致
 - [ ] 后续任务随进展持续补充...
 
 <details>

@@ -4,7 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "ready": "vp check && vp run -r test && vp run -r build",
+    "ready": "vp check && vp run editorconfig && vp run -r test && vp run -r build",
+    "editorconfig": "EC_VERSION=v4.1.0 editorconfig-checker",
     "dev": "vp run website#dev",
     "prepare": "vp config"
   },
@@ -14,6 +15,7 @@
     "@commitlint/config-conventional": "^21.3.0",
     "@commitlint/config-pnpm-scopes": "^21.3.0",
     "@commitlint/types": "^21.3.0",
+    "editorconfig-checker": "^7.0.0",
     "vite-plus": "catalog:"
   },
   "devEngines": {

@@ -11,8 +11,10 @@ MindBuild 是一个「应物随心、与子偕行」的 AI 协作者。
 先把仓库做成统一、可检查的工程底座，让后面的人机协同开发都按同一套契约工作。
 
 - [x] 以 Vite+ 作为统一工具链，并用 monorepo 组织仓库
-- [ ] 约束 commit message 规范
+- [x] 约束 commit message 规范
 - [ ] 移除 Vite+ Monorepo 的示例包
+- [ ] 明确 catalog 的收录范围与版本升级方式
+- [ ] 统一全仓使用 LF，并避免 Git 客户端改写换行
 - [ ] 后续任务随进展持续补充...
 
 <details>

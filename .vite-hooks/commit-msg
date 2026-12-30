@@ -1,0 +1,4 @@
+# GUI clients show color codes as text, so color stays off unless the output is a terminal.
+[ -t 1 ] || [ -n "$FORCE_COLOR" ] || export NO_COLOR=1
+
+vp exec commitlint --edit "$1"

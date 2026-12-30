@@ -10,6 +10,10 @@
   },
   "devDependencies": {
     "@cloudflare/oxlint-config": "^0.3.0",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@commitlint/config-pnpm-scopes": "^21.3.0",
+    "@commitlint/types": "^21.3.0",
     "vite-plus": "catalog:"
   },
   "devEngines": {
